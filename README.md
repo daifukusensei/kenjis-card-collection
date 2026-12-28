@@ -1,6 +1,6 @@
 # Kenji's Card Collection
 
-An Android app for managing a Pokémon TCG collection. Forever free, with no ads and no account required. So-named as it's originally created for my friend to manage his card collection.
+An Android app for managing a Pokémon TCG collection. **Forever free, with no ads and no account required.** So-named as it's originally created for my friend to manage his card collection.
 
 ## Features
 - Add cards to collections via camera scan or manual text search
@@ -17,7 +17,7 @@ An Android app for managing a Pokémon TCG collection. Forever free, with no ads
 </p>
 
 *Card artwork and names are blurred in these screenshots, not in the app
-([why](#trademarks)).*
+(see [why](#trademarks)).*
 
 Card data and pictures come from [TCGdex](https://tcgdex.dev). It has no picture
 of many Japanese cards: those show a placeholder, or your own photo.
