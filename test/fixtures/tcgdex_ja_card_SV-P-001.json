@@ -1,0 +1,46 @@
+{
+ "category": "Pokemon",
+ "id": "SV-P-001",
+ "illustrator": "Atsushi Furusawa",
+ "localId": "001",
+ "name": "ピカチュウ",
+ "rarity": "Promo",
+ "set": {
+  "cardCount": {
+   "official": 0,
+   "total": 288
+  },
+  "id": "SV-P",
+  "name": "スカーレット&バイオレット プロモカード"
+ },
+ "variants": {
+  "firstEdition": false,
+  "holo": false,
+  "normal": true,
+  "reverse": false,
+  "wPromo": false
+ },
+ "dexId": [
+  25
+ ],
+ "hp": 60,
+ "types": [
+  "Lightning"
+ ],
+ "description": "カードの説明。",
+ "stage": "Basic",
+ "weaknesses": [
+  {
+   "type": "Fighting",
+   "value": "x2"
+  }
+ ],
+ "resistances": [],
+ "retreat": 1,
+ "regulationMark": "G",
+ "legal": {
+  "standard": false,
+  "expanded": false
+ },
+ "updated": "2026-11-24T15:07:22.709Z"
+}

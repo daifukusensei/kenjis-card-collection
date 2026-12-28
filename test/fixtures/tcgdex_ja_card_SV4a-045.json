@@ -1,0 +1,47 @@
+{
+ "category": "Pokemon",
+ "id": "SV4a-045",
+ "illustrator": "KIYOTAKA OSHIYAMA",
+ "image": "https://assets.tcgdex.net/ja/SV/SV4a/045",
+ "localId": "045",
+ "name": "ウミトリオ",
+ "rarity": "None",
+ "set": {
+  "cardCount": {
+   "official": 190,
+   "total": 360
+  },
+  "id": "SV4a",
+  "name": "シャイニートレジャーex"
+ },
+ "variants": {
+  "firstEdition": false,
+  "holo": false,
+  "normal": true,
+  "reverse": true,
+  "wPromo": false
+ },
+ "dexId": [
+  961
+ ],
+ "hp": 90,
+ "types": [
+  "Water"
+ ],
+ "evolveFrom": "ウミディグダ",
+ "description": "カードの説明。",
+ "stage": "Stage1",
+ "weaknesses": [
+  {
+   "type": "Lightning",
+   "value": "×2"
+  }
+ ],
+ "retreat": 2,
+ "regulationMark": "G",
+ "legal": {
+  "standard": false,
+  "expanded": false
+ },
+ "updated": "2026-11-24T15:07:23.501Z"
+}

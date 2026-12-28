@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: everything but the downloaded card pictures, which
+     download again; Google keeps at most 25 MB per app. Moving to a new phone
+     directly has no such limit, so it takes the pictures too. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" path="app_flutter/card_images" />
+    </cloud-backup>
+</data-extraction-rules>

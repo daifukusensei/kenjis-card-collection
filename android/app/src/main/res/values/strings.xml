@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The full name on purpose (user), although launchers cut it to
+         "Kenji's Card …". Same as appName in lib/app_info.dart. -->
+    <string name="app_name">Kenji\'s Card Collection</string>
+</resources>
