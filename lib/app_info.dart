@@ -5,7 +5,7 @@ import 'package:material_ui/material_ui.dart';
 const appName = "Kenji's Card Collection";
 
 /// Kept equal to pubspec.yaml's version by a test (no plugin needed).
-const appVersion = '0.49.1';
+const appVersion = '1.0.0';
 
 /// "View licenses" has the packages' licenses and this app's own: Flutter bundles
 /// the repo's LICENSE by itself, under the package name.
